@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Зерно — кофейня на Артёма</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&family=Prata&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1f3a2e;--ink:#f1ead8;--mute:#a9bdae;--acc:#e8b84a;--line:#3d5c4d;--d:"Prata",Georgia,serif;--b:"Onest",system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15281f;--line:#2c4639}}
+:root[data-theme="dark"]{--bg:#15281f;--line:#2c4639}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 var(--b)}
+.w{max-width:1000px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+header{display:flex;justify-content:space-between;padding:26px 0;color:var(--mute)}header b{font:1.5rem var(--d);color:var(--ink)}
+.hero{padding:9vh 0 10vh}
+h1{font:400 clamp(3rem,12vw,9rem)/.95 var(--d);margin:0;letter-spacing:-.02em}
+h1 span{display:inline-block;animation:drop 1s cubic-bezier(.2,.8,.2,1) both}h1 span:nth-child(2){animation-delay:.12s}
+@keyframes drop{from{opacity:0;transform:translateY(-.4em) rotate(-2deg)}}
+.hero p{max-width:30rem;color:var(--mute);font-size:1.2rem;margin:32px 0 22px}
+.open{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);padding:10px 18px;border-radius:99px}
+.open i{width:9px;height:9px;border-radius:50%;background:#777}.open.on i{background:#7ddc8c}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font:400 1.8rem var(--d);margin:0 0 28px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 64px}
+.it{display:flex;align-items:baseline;gap:8px;padding:10px 0}.it::after{content:"";order:2;flex:1;border-bottom:1px dotted var(--line);min-width:20px}
+.it span:first-child{order:1}.it em{order:3;font-style:normal;color:var(--acc);font-variant-numeric:tabular-nums}
+.it small{display:block;color:var(--mute);font-size:.88rem}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:40px}.info p{margin:0 0 8px;color:var(--mute)}.info b{color:var(--ink);font-weight:500}
+footer{padding:36px 0 48px;color:var(--mute);font-size:.9rem}
+@media(max-width:700px){.menu,.info{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><div class="w">
+<header><b>Зерно</b><span>ул. Артёма, 14</span></header>
+<div class="hero"><h1><span>Кофе,</span> <span>без спешки</span></h1>
+<p>Обжариваем сами по четвергам, завариваем тогда, когда вы уже сели. Рядом с рынком, окна во двор.</p>
+<div class="open" id="o"><i></i><span id="t"></span></div></div>
+<section><h2>Что пьём</h2><div class="menu">
+<div class="it"><span>Эспрессо<small>Эфиопия, ягодный</small></span><em>110</em></div>
+<div class="it"><span>Флэт уайт<small>двойной, 180 мл</small></span><em>210</em></div>
+<div class="it"><span>Фильтр дня<small>спросите, что сегодня</small></span><em>190</em></div>
+<div class="it"><span>Раф с лавандой<small>на сливках</small></span><em>260</em></div>
+<div class="it"><span>Какао<small>на тёмном шоколаде</small></span><em>230</em></div>
+<div class="it"><span>Круассан<small>из пекарни напротив</small></span><em>140</em></div></div></section>
+<section><h2>Как нас найти</h2><div class="info"><div><p><b>Адрес</b><br>Днепр, ул. Артёма, 14, вход со двора</p><p><b>Телефон</b><br>+380 56 000 00 00</p></div>
+<div><p><b>Пн–Пт</b> 8:00–20:00</p><p><b>Сб–Вс</b> 9:00–21:00</p><p>Пёс разрешён, розетки есть.</p></div></div></section>
+<footer>Демо-сайт кофейни</footer></div>
+<script>var d=new Date(),wd=d.getDay(),h=d.getHours()+d.getMinutes()/60,we=wd==0||wd==6,a=we?9:8,c=we?21:20,on=h>=a&&h<c,o=document.getElementById('o');
+o.className='open'+(on?' on':'');document.getElementById('t').textContent=on?'Открыты до '+c+':00':'Закрыто, откроемся в '+(h<a?a:(wd==5?9:(wd==6?8:a)))+':00'</script></body></html>

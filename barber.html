@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KNOT — барбершоп</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141210;--card:#1c1916;--g:#c9a46a;--m:#9b9186;--l:#2d2823}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:#efe8dc;font:400 15px/1.7 Montserrat,sans-serif}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw;border-bottom:1px solid var(--l)}
+.logo{font:600 30px "Cormorant Garamond",serif;letter-spacing:.3em}
+nav{display:flex;gap:32px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--m)}nav a:hover{color:var(--g)}
+.btn{border:1px solid var(--g);color:var(--g);padding:14px 34px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;display:inline-block;transition:.35s}.btn:hover{background:var(--g);color:#141210}
+.hero{text-align:center;padding:16vh 6vw 14vh;position:relative}
+.hero::before{content:"";position:absolute;inset:6vh 12vw;border:1px solid var(--l);pointer-events:none}
+.hero small{color:var(--g);letter-spacing:.4em;font-size:12px;text-transform:uppercase}
+.hero h1{font:500 clamp(54px,10vw,140px)/1 "Cormorant Garamond",serif;margin:22px 0}.hero h1 em{color:var(--g)}
+.hero p{max-width:460px;margin:0 auto 38px;color:var(--m)}
+section{padding:11vh 6vw}h2{font:500 clamp(36px,5vw,60px) "Cormorant Garamond",serif;text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:var(--m);margin-bottom:54px}
+.list{max-width:760px;margin:auto}.row{display:flex;gap:14px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--l)}
+.row h3{font:600 24px "Cormorant Garamond",serif}.row p{color:var(--m);font-size:13px}.row .d{flex:1;border-bottom:1px solid var(--l);transform:translateY(-4px)}.row b{color:var(--g);font-weight:500;font-size:18px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:900px;margin:auto}
+.m{background:var(--card);padding:38px 24px;text-align:center;border:1px solid var(--l);transition:.35s}.m:hover{border-color:var(--g);transform:translateY(-6px)}
+.av{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;border:1px solid var(--g);display:grid;place-items:center;font:500 34px "Cormorant Garamond",serif;color:var(--g)}
+.m h3{font:600 22px "Cormorant Garamond",serif}.m p{color:var(--m);font-size:13px}
+.cta{text-align:center;background:var(--card);border-block:1px solid var(--l)}.cta p{margin:14px 0 30px;color:var(--m)}
+footer{padding:40px 6vw;color:var(--m);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:700px){nav{display:none}.hero::before{inset:4vh 4vw}}
+</style></head><body>
+<header><a class="logo" href="#">KNOT</a><nav><a href="#s">Услуги</a><a href="#t">Мастера</a></nav><a class="btn" href="#r">Записаться</a></header>
+<div class="hero"><small>Барбершоп · с 2016</small><h1>Стрижка с <em>характером</em></h1><p>Классические и современные мужские стрижки, уход за бородой и горячее бритьё. Без очередей: только по записи.</p><a class="btn" href="#r">Выбрать время</a></div>
+<section id="s"><h2>Услуги</h2><p class="sub">Цены указаны за одну процедуру</p><div class="list">
+<div class="row"><div><h3>Мужская стрижка</h3><p>Консультация, мытьё головы, укладка</p></div><span class="d"></span><b>$25</b></div>
+<div class="row"><div><h3>Моделирование бороды</h3><p>Контур, масло, горячее полотенце</p></div><span class="d"></span><b>$19</b></div>
+<div class="row"><div><h3>Королевское бритьё</h3><p>Опасная бритва, уходовая косметика</p></div><span class="d"></span><b>$22</b></div>
+<div class="row"><div><h3>Стрижка + борода</h3><p>Полный комплекс за один визит</p></div><span class="d"></span><b>$40</b></div></div></section>
+<section id="t" style="padding-top:2vh"><h2>Мастера</h2><p class="sub">Каждый работает от 5 лет</p><div class="team">
+<div class="m"><div class="av">А</div><h3>Артём</h3><p>Классические стрижки</p></div><div class="m"><div class="av">М</div><h3>Макс</h3><p>Фейды и текстура</p></div><div class="m"><div class="av">Д</div><h3>Денис</h3><p>Борода и бритьё</p></div></div></section>
+<section id="r" class="cta"><h2>Запись на приём</h2><p>Позвоните или напишите в мессенджер</p><a class="btn" href="#">+380 00 000 00 00</a></section>
+<footer><span>KNOT — концепт сайта барбершопа</span><span>Сделано в LEVIA STUDIO</span></footer></body></html>
